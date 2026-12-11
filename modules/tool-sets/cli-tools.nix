@@ -56,5 +56,7 @@
 
     # zip
     unzip
+    zip
+    p7zip
   ];
 }

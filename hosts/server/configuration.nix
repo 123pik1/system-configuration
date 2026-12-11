@@ -21,6 +21,7 @@
     ./../../modules/secrets.nix
     ./../../modules/services/kiwix.nix
     ./../../modules/services/ollama.nix
+    ./../../modules/services/grafana.nix
   ];
 
   sops = {

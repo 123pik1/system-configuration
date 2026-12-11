@@ -70,13 +70,13 @@ in
     # PWAS #
     ########
     pkgs.chromium
-    dcPWA
     nextcloudPWA
     githubPWA
     whiteboardPWA
     dockerPWA
     enauczaniePWA
     geminiPWA
+    dcPWA
 
   ];
 }

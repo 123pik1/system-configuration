@@ -7,6 +7,9 @@
     nixd
     nixfmt
 
+    go
+    golangci-lint
+
     lua
     luajit
 
