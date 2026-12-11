@@ -5,7 +5,6 @@ in
 {
   sops.secrets."grafana_secret_key" = {
     owner = config.services.grafana.user;
-    group = config.services.grafana.group;
     mode = "0400";
   };
 
