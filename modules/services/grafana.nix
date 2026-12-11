@@ -4,7 +4,6 @@ let
 in
 {
   sops.secrets."grafana_secret_key" = {
-    owner = config.services.grafana.user;
     mode = "0400";
   };
 
