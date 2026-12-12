@@ -4,7 +4,6 @@ let
 in
 {
   sops.secrets."grafana_secret_key" = {
-    mode = "0400";
   };
 
   services.grafana = {
