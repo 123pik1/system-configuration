@@ -62,6 +62,7 @@ in
           "api-blog.${domain}" = "http://127.0.0.1:${blogBackendPort}";
           "blog.${domain}" = "http://127.0.0.1:${blogFrontendPot}";
           "git.${domain}" = "http://127.0.0.1:${gitPort}";
+          "grafana.${domain}" = "http://127.0.0.1:9000";
           "handle-everything-else" = {
             service = "http_status:404";
           };
