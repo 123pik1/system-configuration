@@ -22,6 +22,7 @@
     ./../../modules/services/kiwix.nix
     ./../../modules/services/ollama.nix
     ./../../modules/services/grafana.nix
+    ./../../modules/services/prometheus.nix
   ];
 
   sops = {
