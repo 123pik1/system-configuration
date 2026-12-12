@@ -21,24 +21,23 @@ in
         listenAddress = "127.0.0.1";
         runAsLocalSuperUser = true;
       };
-
-      scrapeConfig = [
-        {
-          job_name = "node";
-          scrape_interval = "15s";
-          static_configs = [
-            { targets = [ "127.0.0.1:${toString config.services.prometheus.exporters.node.port}" ]; }
-          ];
-        }
-        {
-          job_name = "postgres";
-          scrape_interval = "30s";
-          static_configs = [
-            { targets = [ "127.0.0.1:${toString config.services.prometheus.exporters.postgres.port}" ]; }
-          ];
-        }
-      ];
     };
-
+    scrapeConfigs = [
+      {
+        job_name = "node";
+        scrape_interval = "15s";
+        static_configs = [
+          { targets = [ "127.0.0.1:${toString config.services.prometheus.exporters.node.port}" ]; }
+        ];
+      }
+      {
+        job_name = "postgres";
+        scrape_interval = "30s";
+        static_configs = [
+          { targets = [ "127.0.0.1:${toString config.services.prometheus.exporters.postgres.port}" ]; }
+        ];
+      }
+    ];
   };
+
 }
