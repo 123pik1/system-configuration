@@ -5,6 +5,13 @@ let
 in
 {
 
+  users.groups.lldap = { };
+
+  users.users.lldap = {
+    group = "lldap";
+    isSystemUser = true;
+  };
+
   sops.secrets."lldap_user_password" = {
     owner = "lldap";
     mode = "0400";
