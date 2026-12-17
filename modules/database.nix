@@ -22,7 +22,17 @@ in
 
   services.postgresql = {
     enable = true;
-    ensureDatabases = [ "blog_db" ];
+    ensureDatabases = [
+      "blog_db"
+      "lldap"
+    ];
+    ensureUsers = [
+      {
+        name = "lldap";
+        ensureDBOwnership = true;
+      }
+
+    ];
 
     authentication = pkgs.lib.mkAfter ''
       local     blog_db     ${blog_db_user}                   md5
@@ -42,7 +52,10 @@ in
 
   services.postgresqlBackup = {
     enable = true;
-    databases = [ "blog_db" ];
+    databases = [
+      "blog_db"
+      "lldap"
+    ];
     location = "/home/pik/backup/"; # lub ścieżka na Twoim dysku SSD
     startAt = "*-*-* 01:15:00"; # Codziennie o 01:15
   };
