@@ -37,8 +37,8 @@ in
       http_url = "https://ldap.123pik1.ovh";
 
       ldap_base_dn = "dc=123pik1,dc=ovh";
-      ldap_user_dn = "123pik1";
-      ldap_user_email = "123pik1@123pik1.ovh";
+      ldap_user_dn = "admin";
+      ldap_user_email = "admin@123pik1.ovh";
       force_ldap_user_pass_reset = false;
 
       database_url = "postgres:///lldap?host=/run/postgresql";
