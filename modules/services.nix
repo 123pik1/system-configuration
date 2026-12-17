@@ -63,6 +63,7 @@ in
           "blog.${domain}" = "http://127.0.0.1:${blogFrontendPot}";
           "git.${domain}" = "http://127.0.0.1:${gitPort}";
           "grafana.${domain}" = "http://127.0.0.1:3000";
+          "ldap.${domain}" = "http://127.0.0.1:${toString config.services.lldap.settings.http_port}";
           "handle-everything-else" = {
             service = "http_status:404";
           };
