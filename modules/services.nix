@@ -28,6 +28,7 @@ in
 
   imports = [
     (import ./services/ocis.nix {
+      inherit config;
       inherit pkgs;
       drivePort = drivePort;
       dataDir = cloudDriveDataDir;
