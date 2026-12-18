@@ -1,10 +1,10 @@
 {
+  config,
   pkgs,
   drivePort,
   dataDir,
   backupDir,
   domain,
-  config,
   ...
 }:
 let
